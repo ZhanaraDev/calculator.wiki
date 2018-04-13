@@ -6,4 +6,7 @@ _**Description**_
 ***
 
 **Database**: sqllite-3
+***
+
+**IDE**: PyCHarm
 
